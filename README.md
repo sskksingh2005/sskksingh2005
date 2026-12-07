@@ -37,7 +37,7 @@
 <br/>
 
 <div align="center">
-  <img src="assets/stats-section.svg" width="100%" alt="GitHub stats, contribution streak and most used languages" />
+  <img src="assets/stats-section.svg" width="100%" alt="Developer Command Hub: GitHub stats, contribution streak, and most used languages" />
 </div>
 
 <br/>
