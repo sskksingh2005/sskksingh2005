@@ -1,19 +1,18 @@
-<div align="center"><img src="assets/banner-live.svg" alt="Profile Banner" width="100%" /></div>
-
-<br/>
 <div align="center">
-  <img src="assets/section-divider.svg" width="100%" alt="" />
+  <img src="./assets/avatar-neon.png" alt="Swapnil Singh" width="150" />
+  <h1>Swapnil Singh</h1>
+  <p><a href="https://github.com/sskksingh2005">@sskksingh2005</a></p>
+  <p>CSE Student | Builder | Learner</p>
+  <p><em>Turning ideas into real solutions through code, AI and creativity.</em></p>
+  <p>
+    <img src="https://img.shields.io/badge/Location-Dehradun%2C%20India-7C3AED?style=flat-square&logo=googlemaps&logoColor=white" alt="Location: Dehradun, India" />
+    <a href="mailto:swapnilsingh2005@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-06B6D4?style=flat-square&logo=gmail&logoColor=white" alt="Email: swapnilsingh2005@gmail.com" /></a>
+    <a href="https://www.linkedin.com/in/sskksingh"><img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn: sskksingh" /></a>
+    <a href="https://github.com/sskksingh2005"><img src="https://img.shields.io/badge/GitHub-sskksingh2005-3B82F6?style=flat-square&logo=github&logoColor=white" alt="GitHub: sskksingh2005" /></a>
+  </p>
 </div>
-<br/>
-
-<!-- ============ 2. PROFILE CARD ============ -->
-<div align="center">
-  <img src="assets/profile-card.svg" width="100%" alt="Swapnil Singh - CSE Student | Builder | Learner" />
-</div>
-
 
 <br/>
-
 <div align="center">
   <img src="assets/section-divider.svg" width="100%" alt="" />
 </div>
