@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" preserveAspectRatio="none" role="img" aria-label="Electric violet, royal blue and neon cyan glowing divider">
+  <defs>
+    <linearGradient id="neonGradient" x1="0" y1="12" x2="1200" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0"/>
+      <stop offset="0.18" stop-color="#8B5CF6"/>
+      <stop offset="0.52" stop-color="#3B82F6"/>
+      <stop offset="0.84" stop-color="#00F5D4"/>
+      <stop offset="1" stop-color="#00F5D4" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="neonGlow" x="-10%" y="-150%" width="120%" height="400%">
+      <feGaussianBlur stdDeviation="3" />
+    </filter>
+  </defs>
+  <path d="M0 12H1200" fill="none" stroke="url(#neonGradient)" stroke-width="6" opacity="0.55" filter="url(#neonGlow)" />
+  <path d="M0 12H1200" fill="none" stroke="url(#neonGradient)" stroke-width="1.5" />
+</svg>
