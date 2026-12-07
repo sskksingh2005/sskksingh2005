@@ -1,4 +1,4 @@
-<div align="center"><img src="./assets/banner-live.jpg" alt="Profile Banner" width="100%" /></div>
+<div align="center"><img src="assets/banner-live.svg" alt="Profile Banner" width="100%" /></div>
 
 <br/>
 <div align="center">
