@@ -46,34 +46,55 @@
 
 <!-- ============ 4. FEATURED PROJECTS ============ -->
 <h3 align="center">🚀 Featured Projects</h3>
+<p align="center"><em>From artisan craft and safer roads to trusted reporting and smarter homes.</em></p>
 
-<table align="center" width="650" border="1" bordercolor="#26364f" frame="void" rules="all" cellpadding="6" cellspacing="4" bgcolor="#070d1d">
+<table align="center" width="100%" border="0" cellpadding="0" cellspacing="14" bgcolor="#0D1117">
   <tr>
-    <td width="50%" height="220" valign="top" bgcolor="#0a1128">
-      <p align="center"><img src="assets/kalakriti (1).svg" width="90" height="90" alt="Kalakriti+ logo" /><br/>
-      <strong><font color="#58A6FF">Kalakriti+</font></strong><br/>
-      <small><font color="#C9D1D9">AI-driven market-linkage platform for artisans.</font></small><br/>
-      <small><code>React</code> <code>FastAPI</code> <code>PostgreSQL</code></small></p>
+    <td width="50%" valign="top">
+      <table width="100%" height="420" border="1" bordercolor="#8B5CF6" cellpadding="18" cellspacing="0" bgcolor="#0F172A">
+        <tr><td align="center" valign="top">
+          <img src="assets/project-kalakriti.png" width="180" alt="Kalakriti+ artisan craft emblem" />
+          <h3 align="center"><font color="#A855F7">Kalakriti+</font></h3>
+          <p align="center"><font color="#C9D1D9">A digital marketplace that helps artisan makers showcase their craft and reach new customers.</font></p>
+          <p align="center"><code>React</code> <code>FastAPI</code> <code>PostgreSQL</code></p>
+          <p align="center"><a href="https://github.com/sskksingh2005?tab=repositories"><strong><font color="#8B5CF6">Explore Project ↗</font></strong></a></p>
+        </td></tr>
+      </table>
     </td>
-    <td width="50%" height="220" valign="top" bgcolor="#0a1128">
-      <p align="center"><img src="assets/raahprahari (1).svg" width="90" height="90" alt="RaahPrahari logo" /><br/>
-      <strong><font color="#58A6FF">RaahPrahari</font></strong><br/>
-      <small><font color="#C9D1D9">Hill-road safety and community reports.</font></small><br/>
-      <small><code>React</code> <code>FastAPI</code> <code>PostgreSQL</code></small></p>
+    <td width="50%" valign="top">
+      <table width="100%" height="420" border="1" bordercolor="#3B82F6" cellpadding="18" cellspacing="0" bgcolor="#0F172A">
+        <tr><td align="center" valign="top">
+          <img src="assets/project-raahprahari.png" width="180" alt="RaahPrahari mountain road safety emblem" />
+          <h3 align="center"><font color="#3B82F6">RaahPrahari</font></h3>
+          <p align="center"><font color="#C9D1D9">A community-led safety platform for sharing local hazards and improving awareness on hill routes.</font></p>
+          <p align="center"><code>React</code> <code>FastAPI</code> <code>PostgreSQL</code></p>
+          <p align="center"><a href="https://github.com/sskksingh2005?tab=repositories"><strong><font color="#3B82F6">Explore Project ↗</font></strong></a></p>
+        </td></tr>
+      </table>
     </td>
   </tr>
   <tr>
-    <td width="50%" height="220" valign="top" bgcolor="#0a1128">
-      <p align="center"><img src="assets/sakshya (1).svg" width="90" height="90" alt="Sakshya logo" /><br/>
-      <strong><font color="#58A6FF">Sakshya</font></strong><br/>
-      <small><font color="#C9D1D9">Silent reporting with SHA-256 evidence integrity.</font></small><br/>
-      <small><code>React</code> <code>Node.js</code> <code>PostgreSQL</code></small></p>
+    <td width="50%" valign="top">
+      <table width="100%" height="420" border="1" bordercolor="#00F5D4" cellpadding="18" cellspacing="0" bgcolor="#0F172A">
+        <tr><td align="center" valign="top">
+          <img src="assets/project-sakshya.png" width="180" alt="Sakshya evidence shield emblem" />
+          <h3 align="center"><font color="#00F5D4">Sakshya</font></h3>
+          <p align="center"><font color="#C9D1D9">A discreet reporting workflow designed to preserve evidence integrity from submission through review.</font></p>
+          <p align="center"><code>React</code> <code>Node.js</code> <code>PostgreSQL</code></p>
+          <p align="center"><a href="https://github.com/sskksingh2005?tab=repositories"><strong><font color="#00F5D4">Explore Project ↗</font></strong></a></p>
+        </td></tr>
+      </table>
     </td>
-    <td width="50%" height="220" valign="top" bgcolor="#0a1128">
-      <p align="center"><img src="assets/fixaura (1).svg" width="90" height="90" alt="FixAura logo" /><br/>
-      <strong><font color="#58A6FF">FixAura</font></strong><br/>
-      <small><font color="#C9D1D9">AI home-repair assistant with AR guidance.</font></small><br/>
-      <small><code>React</code> <code>OpenAI</code> <code>Tailwind</code></small></p>
+    <td width="50%" valign="top">
+      <table width="100%" height="420" border="1" bordercolor="#A855F7" cellpadding="18" cellspacing="0" bgcolor="#0F172A">
+        <tr><td align="center" valign="top">
+          <img src="assets/project-homegenie.png" width="180" alt="HomeGenie smart home emblem" />
+          <h3 align="center"><font color="#A855F7">HomeGenie</font></h3>
+          <p align="center"><font color="#C9D1D9">A friendly smart-home companion that brings device controls and household routines into one place.</font></p>
+          <p align="center"><code>Smart Home</code> <code>IoT</code> <code>Automation</code></p>
+          <p align="center"><a href="https://github.com/sskksingh2005?tab=repositories"><strong><font color="#A855F7">Explore Project ↗</font></strong></a></p>
+        </td></tr>
+      </table>
     </td>
   </tr>
 </table>
