@@ -13,13 +13,13 @@
   <p>
     <img src="https://img.shields.io/badge/BTECH%20CSE-8B5CF6?style=flat" alt="BTECH CSE" />
     <img src="https://img.shields.io/badge/3RD%20YEAR%20STUDENT-3B82F6?style=flat" alt="3RD YEAR STUDENT" />
-    <img src="https://img.shields.io/badge/LOCATION%20DEHRADUN-0D1117?style=flat&logo=googlemaps&logoColor=00F5D4" alt="LOCATION DEHRADUN" />
+    <img src="https://img.shields.io/badge/LOCATION%20DEHRADUN-0891B2?style=flat&logo=googlemaps&logoColor=white" alt="LOCATION DEHRADUN" />
   </p>
   <p><em>Crafting scalable web apps, smart AI workflows, and clean systems.</em></p>
   <p>
-    <a href="mailto:swapnilsingh2005@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0D1117?style=flat&logo=gmail&logoColor=00F5D4" alt="EMAIL" /></a>
-    <a href="https://www.linkedin.com/in/sskksingh"><img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=flat&logo=linkedin&logoColor=3B82F6" alt="LINKEDIN" /></a>
-    <a href="https://github.com/sskksingh2005"><img src="https://img.shields.io/badge/GITHUB-0D1117?style=flat&logo=github&logoColor=8B5CF6" alt="GITHUB" /></a>
+    <a href="mailto:swapnilsingh2005@gmail.com"><img src="https://img.shields.io/badge/EMAIL-7C3AED?style=flat&logo=gmail&logoColor=white" alt="EMAIL" /></a>
+    <a href="https://www.linkedin.com/in/sskksingh"><img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=flat&logo=linkedin&logoColor=white" alt="LINKEDIN" /></a>
+    <a href="https://github.com/sskksingh2005"><img src="https://img.shields.io/badge/GITHUB-06B6D4?style=flat&logo=github&logoColor=white" alt="GITHUB" /></a>
   </p>
 </div>
 
