@@ -1,7 +1,4 @@
-<!-- ============ 1. BANNER ============ -->
-<div align="center">
-  <img src="assets/hero-banner-v2.svg" width="100%" alt="Swapnil Singh - Dream. Build. Create. Impact." />
-</div>
+<div align="center"><img src="./assets/banner-live.jpg" alt="Profile Banner" width="100%" /></div>
 
 <br/>
 <div align="center">
