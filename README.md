@@ -6,13 +6,16 @@
   <img src="./assets/avatar-neon.png" alt="Swapnil Singh" width="150" />
   <h1>Swapnil Singh</h1>
   <p><a href="https://github.com/sskksingh2005">@sskksingh2005</a></p>
-  <p>CSE Student | Builder | Learner</p>
-  <p><em>Turning ideas into real solutions through code, AI and creativity.</em></p>
   <p>
-    <img src="https://img.shields.io/badge/Location-Dehradun%2C%20India-7C3AED?style=flat-square&logo=googlemaps&logoColor=white" alt="Location: Dehradun, India" />
-    <a href="mailto:swapnilsingh2005@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-06B6D4?style=flat-square&logo=gmail&logoColor=white" alt="Email: swapnilsingh2005@gmail.com" /></a>
-    <a href="https://www.linkedin.com/in/sskksingh"><img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn: sskksingh" /></a>
-    <a href="https://github.com/sskksingh2005"><img src="https://img.shields.io/badge/GitHub-sskksingh2005-3B82F6?style=flat-square&logo=github&logoColor=white" alt="GitHub: sskksingh2005" /></a>
+    <img src="https://img.shields.io/badge/BTECH%20CSE-4F46E5?style=flat" alt="BTECH CSE" />
+    <img src="https://img.shields.io/badge/3RD%20YEAR%20STUDENT-2563EB?style=flat" alt="3RD YEAR STUDENT" />
+    <img src="https://img.shields.io/badge/LOCATION%20DEHRADUN-0891B2?style=flat" alt="LOCATION DEHRADUN" />
+  </p>
+  <p><em>Crafting scalable web apps, smart AI workflows, and clean systems.</em></p>
+  <p>
+    <a href="mailto:swapnilsingh2005@gmail.com"><img src="https://img.shields.io/badge/EMAIL-4F46E5?style=flat&logo=gmail&logoColor=white" alt="EMAIL" /></a>
+    <a href="https://www.linkedin.com/in/sskksingh"><img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=flat&logo=linkedin&logoColor=white" alt="LINKEDIN" /></a>
+    <a href="https://github.com/sskksingh2005"><img src="https://img.shields.io/badge/GITHUB-0891B2?style=flat&logo=github&logoColor=white" alt="GITHUB" /></a>
   </p>
 </div>
 
