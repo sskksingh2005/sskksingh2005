@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title desc">
+  <title id="title">A Neon-Cyber Workspace</title>
+  <desc id="desc">A cozy dark desk with a laptop, glowing screen, desk lamp, and a small plant in purple, blue, and cyan light.</desc>
+  <defs>
+    <linearGradient id="backdrop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset=".55" stop-color="#111827"/>
+      <stop offset="1" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" x2="1">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset=".52" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#00F5D4"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="958" height="248" rx="22" fill="url(#backdrop)" stroke="url(#neon)" stroke-opacity=".65"/>
+  <circle cx="750" cy="69" r="52" fill="#3B82F6" opacity=".08"/>
+  <circle cx="220" cy="90" r="62" fill="#8B5CF6" opacity=".09"/>
+  <path d="M56 202H904" stroke="url(#neon)" stroke-width="2" opacity=".7"/>
+  <path d="M92 207H870L827 231H136Z" fill="#111827" stroke="#3B82F6" stroke-opacity=".55"/>
+  <path d="M305 70Q305 61 314 61H632Q641 61 641 70V177H305Z" fill="#0D1117" stroke="#8B5CF6" stroke-width="2"/>
+  <rect x="318" y="73" width="310" height="91" rx="4" fill="url(#screen)"/>
+  <path d="M337 94H422M337 109H471M337 124H450M337 139H405" stroke="#00F5D4" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <circle cx="585" cy="95" r="18" fill="#8B5CF6" opacity=".26"/>
+  <path d="M285 177H661L644 190H302Z" fill="#111827" stroke="#3B82F6" stroke-opacity=".65"/>
+  <rect x="430" y="178" width="86" height="3" rx="2" fill="#00F5D4" opacity=".8"/>
+  <path d="M193 75L221 75L244 122L223 132Z" fill="#111827" stroke="#3B82F6" stroke-width="2"/>
+  <path d="M205 78L229 124" stroke="#8B5CF6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M232 124L275 124L265 142H241Z" fill="#111827" stroke="#00F5D4" stroke-width="2"/>
+  <path d="M250 143V193M228 197H273" stroke="#8B5CF6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M740 192V136M740 161Q711 146 706 128Q733 128 740 151M740 151Q749 124 777 122Q774 148 740 161M740 177Q717 169 713 153Q733 151 740 166M740 167Q755 146 773 148Q769 165 740 177" fill="#111827" stroke="#00F5D4" stroke-opacity=".8" stroke-width="2"/>
+  <path d="M712 193H769L761 211H720Z" fill="#111827" stroke="#3B82F6" stroke-width="2"/>
+  <circle cx="813" cy="78" r="4" fill="#00F5D4"/>
+  <circle cx="836" cy="98" r="3" fill="#8B5CF6"/>
+  <circle cx="124" cy="98" r="3" fill="#3B82F6"/>
+  <circle cx="159" cy="58" r="4" fill="#00F5D4"/>
+</svg>
