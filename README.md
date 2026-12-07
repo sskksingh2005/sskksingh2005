@@ -4,22 +4,28 @@
 
 <div align="center">
   <img src="./assets/avatar-corner-neon.png" alt="Swapnil Singh" width="180" />
+  <br/><br/>
   <h1>Swapnil Singh</h1>
   <p><strong>@sskksingh2005</strong></p>
+  <br/><br/>
   <p>
     <img src="https://img.shields.io/badge/BTECH%20CSE-8B5CF6?style=flat" alt="BTECH CSE" />
     <img src="https://img.shields.io/badge/3RD%20YEAR%20STUDENT-3B82F6?style=flat" alt="3RD YEAR STUDENT" />
     <img src="https://img.shields.io/badge/LOCATION%20DEHRADUN-0891B2?style=flat&logo=googlemaps&logoColor=white" alt="LOCATION DEHRADUN" />
   </p>
+  <br/><br/>
   <p><em>Crafting scalable web apps, smart AI workflows, and clean systems.</em></p>
+  <br/><br/>
   <p>
     <a href="mailto:swapnilsingh2005@gmail.com"><img src="https://img.shields.io/badge/EMAIL-7C3AED?style=flat&logo=gmail&logoColor=white" alt="EMAIL" /></a>
     <a href="https://www.linkedin.com/in/sskksingh"><img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=flat&logo=linkedin&logoColor=white" alt="LINKEDIN" /></a>
     <a href="https://github.com/sskksingh2005"><img src="https://img.shields.io/badge/GITHUB-06B6D4?style=flat&logo=github&logoColor=white" alt="GITHUB" /></a>
   </p>
+  <br/><br/>
   <p>
     <a href="https://github.com/sskksingh2005"><img src="https://komarev.com/ghpvc/?username=sskksingh2005&amp;label=PROFILE%20VISITORS&amp;color=7C3AED&amp;style=flat" alt="Profile Visitors" /></a>
   </p>
+  <br/><br/>
   <p>
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=16&amp;duration=3500&amp;pause=1000&amp;color=00F5D4&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=45&amp;repeat=true&amp;background=00000000&amp;lines=Designing+sleek+UIs+that+feel+effortless%3BTurning+messy+data+into+clear+stories%3BBuilding+fast+backends+that+scale+smoothly%3BExperimenting+with+AI+ideas+until+they+click%3BSharpening+logic+through+daily+problem-solving" alt="Rotating phrases about design, data, backend systems, AI, and problem-solving" />
   </p>
