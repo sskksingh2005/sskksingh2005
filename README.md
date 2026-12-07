@@ -46,7 +46,7 @@
 
 <!-- ============ 4. FEATURED PROJECTS ============ -->
 <div align="center"><img src="assets/featured-projects-header.svg" alt="Featured Projects" width="360" /></div>
-<p align="center"><em>Real-world systems, AI tools, and full-stack builds engineered from scratch.</em></p>
+<p align="center"><em>Ideas turned into shipped code—full-stack apps, smart systems, and everyday tools.</em></p>
 
 <table align="center" width="100%" border="1" bordercolor="#3B82F6" cellpadding="12" cellspacing="8" bgcolor="#0D1117">
   <tr>
@@ -55,14 +55,14 @@
       <h3 align="center"><font color="#A855F7">Kalakriti+</font></h3>
       <p align="center"><font color="#C9D1D9">A marketplace helping artisans showcase their craft and find new customers.</font></p>
       <p align="center"><code><font color="#3B82F6">React</font></code> <code><font color="#A855F7">FastAPI</font></code> <code><font color="#00F5D4">PostgreSQL</font></code></p>
-      <p align="center"><a href="https://github.com/sskksingh2005?tab=repositories"><strong><font color="#8B5CF6">Explore Project ↗</font></strong></a></p>
+      <p align="center"><a href="https://github.com/sskksingh2005/Kalakriti-Plus"><strong><font color="#8B5CF6">Explore Project ↗</font></strong></a></p>
     </td>
     <td valign="top" align="center" bgcolor="#0F172A">
       <img src="assets/project-raahprahari.png" width="72" height="72" alt="RaahPrahari mountain road safety emblem" />
       <h3 align="center"><font color="#3B82F6">RaahPrahari</font></h3>
       <p align="center"><font color="#C9D1D9">Community reporting that helps drivers navigate hill routes more safely.</font></p>
       <p align="center"><code><font color="#3B82F6">React</font></code> <code><font color="#A855F7">FastAPI</font></code> <code><font color="#00F5D4">PostgreSQL</font></code></p>
-      <p align="center"><a href="https://github.com/sskksingh2005?tab=repositories"><strong><font color="#3B82F6">Explore Project ↗</font></strong></a></p>
+      <p align="center"><a href="https://github.com/sskksingh2005/RaahPrahari"><strong><font color="#3B82F6">Explore Project ↗</font></strong></a></p>
     </td>
   </tr>
   <tr>
@@ -71,14 +71,14 @@
       <h3 align="center"><font color="#00F5D4">Sakshya</font></h3>
       <p align="center"><font color="#C9D1D9">Discreet reports with evidence integrity from submission through review.</font></p>
       <p align="center"><code><font color="#3B82F6">React</font></code> <code><font color="#A855F7">Node.js</font></code> <code><font color="#00F5D4">PostgreSQL</font></code></p>
-      <p align="center"><a href="https://github.com/sskksingh2005?tab=repositories"><strong><font color="#00F5D4">Explore Project ↗</font></strong></a></p>
+      <p align="center"><a href="https://github.com/sskksingh2005/Sakshya"><strong><font color="#00F5D4">Explore Project ↗</font></strong></a></p>
     </td>
     <td valign="top" align="center" bgcolor="#0F172A">
       <img src="assets/project-homegenie.png" width="72" height="72" alt="HomeGenie smart home emblem" />
       <h3 align="center"><font color="#A855F7">HomeGenie</font></h3>
       <p align="center"><font color="#C9D1D9">A smart-home hub for everyday devices and household routines.</font></p>
       <p align="center"><code><font color="#A855F7">Smart Home</font></code> <code><font color="#3B82F6">IoT</font></code> <code><font color="#00F5D4">Automation</font></code></p>
-      <p align="center"><a href="https://github.com/sskksingh2005?tab=repositories"><strong><font color="#A855F7">Explore Project ↗</font></strong></a></p>
+      <p align="center"><a href="https://github.com/sskksingh2005/HomeGenie"><strong><font color="#A855F7">Explore Project ↗</font></strong></a></p>
     </td>
   </tr>
 </table>
