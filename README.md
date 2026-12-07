@@ -151,10 +151,20 @@
 <p align="center">
   <img src="https://img.shields.io/badge/%E2%9C%A6-CONTRIBUTION%20GARDEN-0D1117?style=for-the-badge&labelColor=00F5D4" alt="Contribution Garden" />
 </p>
-<p align="center"><em>A little snapshot of the steady work behind every build.</em></p>
+<p align="center"><em>Real GitHub contribution activity, animated into a snake. Inactive days stay empty.</em></p>
 <div align="center">
-  <img src="assets/contribution-garden.svg" width="100%" alt="A dark contribution matrix with slate cells and purple, blue, and cyan activity levels." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sskksingh2005/sskksingh2005/output/github-contribution-grid-snake-dark.svg" />
+    <img src="assets/contribution-garden.svg" width="100%" alt="Animated snake traversing real GitHub contribution cells, with inactive days left empty." />
+  </picture>
 </div>
+<p align="center"><sub>Contribution intensity:
+  <img src="https://img.shields.io/badge/0-161B22?style=flat-square" alt="No contributions" />
+  <img src="https://img.shields.io/badge/1-8B5CF6?style=flat-square" alt="Level 1" />
+  <img src="https://img.shields.io/badge/2-3B82F6?style=flat-square" alt="Level 2" />
+  <img src="https://img.shields.io/badge/3-A855F7?style=flat-square" alt="Level 3" />
+  <img src="https://img.shields.io/badge/4%2B-00F5D4?style=flat-square" alt="Level 4 or higher" />
+</sub></p>
 
 <br/>
 <div align="center"><img src="assets/neon-divider.svg" width="100%" alt="" /></div>
