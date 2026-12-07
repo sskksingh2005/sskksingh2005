@@ -1,10 +1,6 @@
 <div align="center"><img src="assets/banner-live.svg" alt="Profile Banner" width="100%" /></div>
 
 <br/>
-<div align="center">
-  <img src="assets/neon-divider.svg" width="100%" alt="" />
-</div>
-<br/>
 
 <div align="center">
   <img src="./assets/avatar-corner-neon.png" alt="Swapnil Singh" width="180" />
