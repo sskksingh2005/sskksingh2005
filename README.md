@@ -21,6 +21,12 @@
     <a href="https://www.linkedin.com/in/sskksingh"><img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=flat&logo=linkedin&logoColor=white" alt="LINKEDIN" /></a>
     <a href="https://github.com/sskksingh2005"><img src="https://img.shields.io/badge/GITHUB-06B6D4?style=flat&logo=github&logoColor=white" alt="GITHUB" /></a>
   </p>
+  <p>
+    <a href="https://github.com/sskksingh2005"><img src="https://komarev.com/ghpvc/?username=sskksingh2005&amp;label=PROFILE%20VISITORS&amp;color=7C3AED&amp;style=flat" alt="Profile Visitors" /></a>
+  </p>
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=16&amp;duration=3500&amp;pause=1000&amp;color=00F5D4&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=45&amp;repeat=true&amp;background=00000000&amp;lines=Designing+sleek+UIs+that+feel+effortless%3BTurning+messy+data+into+clear+stories%3BBuilding+fast+backends+that+scale+smoothly%3BExperimenting+with+AI+ideas+until+they+click%3BSharpening+logic+through+daily+problem-solving" alt="Rotating phrases about design, data, backend systems, AI, and problem-solving" />
+  </p>
 </div>
 
 <br/>
