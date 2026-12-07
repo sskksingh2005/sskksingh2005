@@ -45,30 +45,28 @@
 <br/>
 
 <!-- ============ 4. FEATURED PROJECTS ============ -->
-<table align="center" border="1" bordercolor="#3B82F6" cellpadding="7" cellspacing="0" bgcolor="#0F172A">
-  <tr><td align="center"><h3 align="center"><font color="#8B5CF6">Featured</font> <font color="#00F5D4">Projects</font></h3></td></tr>
-</table>
+<div align="center"><img src="assets/featured-projects-header.svg" alt="Featured Projects" width="360" /></div>
 <p align="center"><em>Real-world systems, AI tools, and full-stack builds engineered from scratch.</em></p>
 
-<table align="center" width="100%" border="0" cellpadding="0" cellspacing="14" bgcolor="#0D1117">
+<table align="center" width="100%" border="0" cellpadding="6" cellspacing="0" bgcolor="#0D1117">
   <tr>
     <td width="50%" valign="top">
-      <table width="100%" height="360" border="1" bordercolor="#8B5CF6" cellpadding="16" cellspacing="0" bgcolor="#0F172A">
+      <table width="100%" border="1" bordercolor="#8B5CF6" cellpadding="10" cellspacing="0" bgcolor="#0F172A">
         <tr><td align="center" valign="top">
-          <img src="assets/project-kalakriti.png" width="84" height="84" alt="Kalakriti+ artisan craft emblem" />
+          <img src="assets/project-kalakriti.png" width="72" height="72" alt="Kalakriti+ artisan craft emblem" />
           <h3 align="center"><font color="#A855F7">Kalakriti+</font></h3>
-          <p align="center"><font color="#C9D1D9">A digital marketplace that helps artisan makers showcase their craft and reach new customers.</font></p>
+          <p align="center"><font color="#C9D1D9">A marketplace helping artisans showcase their craft and find new customers.</font></p>
           <p align="center"><code><font color="#3B82F6">React</font></code> <code><font color="#A855F7">FastAPI</font></code> <code><font color="#00F5D4">PostgreSQL</font></code></p>
           <p align="center"><a href="https://github.com/sskksingh2005?tab=repositories"><strong><font color="#8B5CF6">Explore Project ↗</font></strong></a></p>
         </td></tr>
       </table>
     </td>
     <td width="50%" valign="top">
-      <table width="100%" height="360" border="1" bordercolor="#3B82F6" cellpadding="16" cellspacing="0" bgcolor="#0F172A">
+      <table width="100%" border="1" bordercolor="#3B82F6" cellpadding="10" cellspacing="0" bgcolor="#0F172A">
         <tr><td align="center" valign="top">
-          <img src="assets/project-raahprahari.png" width="84" height="84" alt="RaahPrahari mountain road safety emblem" />
+          <img src="assets/project-raahprahari.png" width="72" height="72" alt="RaahPrahari mountain road safety emblem" />
           <h3 align="center"><font color="#3B82F6">RaahPrahari</font></h3>
-          <p align="center"><font color="#C9D1D9">A community-led safety platform for sharing local hazards and improving awareness on hill routes.</font></p>
+          <p align="center"><font color="#C9D1D9">Community reporting that helps drivers navigate hill routes more safely.</font></p>
           <p align="center"><code><font color="#3B82F6">React</font></code> <code><font color="#A855F7">FastAPI</font></code> <code><font color="#00F5D4">PostgreSQL</font></code></p>
           <p align="center"><a href="https://github.com/sskksingh2005?tab=repositories"><strong><font color="#3B82F6">Explore Project ↗</font></strong></a></p>
         </td></tr>
@@ -77,22 +75,22 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <table width="100%" height="360" border="1" bordercolor="#00F5D4" cellpadding="16" cellspacing="0" bgcolor="#0F172A">
+      <table width="100%" border="1" bordercolor="#00F5D4" cellpadding="10" cellspacing="0" bgcolor="#0F172A">
         <tr><td align="center" valign="top">
-          <img src="assets/project-sakshya.png" width="84" height="84" alt="Sakshya evidence shield emblem" />
+          <img src="assets/project-sakshya.png" width="72" height="72" alt="Sakshya evidence shield emblem" />
           <h3 align="center"><font color="#00F5D4">Sakshya</font></h3>
-          <p align="center"><font color="#C9D1D9">A discreet reporting workflow designed to preserve evidence integrity from submission through review.</font></p>
+          <p align="center"><font color="#C9D1D9">Discreet reports with evidence integrity from submission through review.</font></p>
           <p align="center"><code><font color="#3B82F6">React</font></code> <code><font color="#A855F7">Node.js</font></code> <code><font color="#00F5D4">PostgreSQL</font></code></p>
           <p align="center"><a href="https://github.com/sskksingh2005?tab=repositories"><strong><font color="#00F5D4">Explore Project ↗</font></strong></a></p>
         </td></tr>
       </table>
     </td>
     <td width="50%" valign="top">
-      <table width="100%" height="360" border="1" bordercolor="#A855F7" cellpadding="16" cellspacing="0" bgcolor="#0F172A">
+      <table width="100%" border="1" bordercolor="#A855F7" cellpadding="10" cellspacing="0" bgcolor="#0F172A">
         <tr><td align="center" valign="top">
-          <img src="assets/project-homegenie.png" width="84" height="84" alt="HomeGenie smart home emblem" />
+          <img src="assets/project-homegenie.png" width="72" height="72" alt="HomeGenie smart home emblem" />
           <h3 align="center"><font color="#A855F7">HomeGenie</font></h3>
-          <p align="center"><font color="#C9D1D9">A friendly smart-home companion that brings device controls and household routines into one place.</font></p>
+          <p align="center"><font color="#C9D1D9">A smart-home hub for everyday devices and household routines.</font></p>
           <p align="center"><code><font color="#A855F7">Smart Home</font></code> <code><font color="#3B82F6">IoT</font></code> <code><font color="#00F5D4">Automation</font></code></p>
           <p align="center"><a href="https://github.com/sskksingh2005?tab=repositories"><strong><font color="#A855F7">Explore Project ↗</font></strong></a></p>
         </td></tr>
