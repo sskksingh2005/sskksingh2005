@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="8" viewBox="0 0 1200 8" preserveAspectRatio="none" role="img" aria-label="Fading violet, blue, and cyan neon divider">
+  <defs>
+    <linearGradient id="neonGradient" x1="0" y1="4" x2="1200" y2="4" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0"/>
+      <stop offset="0.12" stop-color="#8B5CF6" stop-opacity="0.16"/>
+      <stop offset="0.24" stop-color="#A855F7"/>
+      <stop offset="0.5" stop-color="#3B82F6"/>
+      <stop offset="0.76" stop-color="#00F5D4"/>
+      <stop offset="0.88" stop-color="#00F5D4" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#00F5D4" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softGlow" x="0" y="0" width="1200" height="8" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="0.8"/>
+    </filter>
+  </defs>
+  <path d="M0 4H1200" fill="none" stroke="url(#neonGradient)" stroke-width="2" opacity="0.3" filter="url(#softGlow)"/>
+  <path d="M0 4H1200" fill="none" stroke="url(#neonGradient)" stroke-width="1.2"/>
+</svg>

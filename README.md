@@ -2,7 +2,7 @@
 
 <br/>
 <div align="center">
-  <img src="assets/profile-neon-divider.svg" width="100%" alt="Electric violet, royal blue and neon cyan glow divider" />
+  <img src="assets/neon-divider.svg" width="100%" alt="" />
 </div>
 <br/>
 
@@ -31,7 +31,7 @@
 
 <br/>
 <div align="center">
-  <img src="assets/section-divider.svg" width="100%" alt="" />
+  <img src="assets/neon-divider.svg" width="100%" alt="" />
 </div>
 
 <br/>
@@ -43,7 +43,7 @@
 <br/>
 
 <div align="center">
-  <img src="assets/section-divider.svg" width="100%" alt="" />
+  <img src="assets/neon-divider.svg" width="100%" alt="" />
 </div>
 
 <br/>
@@ -84,7 +84,7 @@
 
 <br/>
 <div align="center">
-  <img src="assets/section-divider.svg" width="100%" alt="" />
+  <img src="assets/neon-divider.svg" width="100%" alt="" />
 </div>
 <br/>
 
@@ -94,16 +94,21 @@
   <img src="https://skillicons.dev/icons?i=java,py,js,react,nextjs,nodejs,express,supabase,postgres,docker,aws,git,tailwind,figma,vscode&perline=15" />
 </div>
 
+<br/>
+<div align="center">
+  <img src="assets/neon-divider.svg" width="100%" alt="" />
+</div>
+<br/>
+
 <!-- ============ 6. SKILLS ============ -->
 <h3 align="center">🎯 Skills</h3>
-<hr color="#30363d" width="100%" />
 <p align="center">
   <img src="assets/skills-badges.svg" width="100%" alt="DSA, SYSTEM DESIGN, PROBLEM SOLVING, DATA ANALYSIS, MACHINE LEARNING, FULL STACK, TEAMWORK, CREATIVITY" />
 </p>
 
 <br/>
 <div align="center">
-  <img src="assets/section-divider.svg" width="100%" alt="" />
+  <img src="assets/neon-divider.svg" width="100%" alt="" />
 </div>
 <br/>
 
@@ -122,6 +127,10 @@
 </picture>
 
 <br/>
+<div align="center">
+  <img src="assets/neon-divider.svg" width="100%" alt="" />
+</div>
+<br/>
 
 <!-- ============ 8. CONNECT ============ -->
 <h3 align="center">🤝 Let's Connect</h3>
@@ -136,7 +145,7 @@
 
 <br/>
 <div align="center">
-  <img src="assets/section-divider.svg" width="100%" alt="" />
+  <img src="assets/neon-divider.svg" width="100%" alt="" />
 </div>
 <br/>
 
