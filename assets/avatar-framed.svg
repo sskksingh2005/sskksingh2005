@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-labelledby="avatarTitle">
+  <title id="avatarTitle">Swapnil Singh neon-framed avatar</title>
+  <defs>
+    <linearGradient id="frameGradient" x1="24" y1="376" x2="376" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="0.5" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#00F5D4"/>
+    </linearGradient>
+    <clipPath id="avatarClip">
+      <circle cx="200" cy="200" r="165"/>
+    </clipPath>
+    <filter id="frameGlow" x="0" y="0" width="400" height="400" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+  <circle cx="200" cy="200" r="174" fill="#0D1117"/>
+  <image href="./avatar-neon.png" x="35" y="35" width="330" height="330" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)"/>
+  <circle cx="200" cy="200" r="174" fill="none" stroke="url(#frameGradient)" stroke-width="8" opacity="0.65" filter="url(#frameGlow)"/>
+  <circle cx="200" cy="200" r="174" fill="none" stroke="url(#frameGradient)" stroke-width="3"/>
+</svg>

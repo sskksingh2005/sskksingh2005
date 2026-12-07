@@ -7,7 +7,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/avatar-neon.png" alt="Swapnil Singh" width="150" />
+  <img src="./assets/avatar-framed.svg" alt="Swapnil Singh" width="180" />
   <h1>Swapnil Singh</h1>
   <p><strong>@sskksingh2005</strong></p>
   <p>
