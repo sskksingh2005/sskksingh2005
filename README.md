@@ -186,13 +186,17 @@
 
 <br/>
 
+<div align="center">
+
 | CURRENTLY | FOCUS |
-|:--|:--:|
+|:--:|:--:|
 | 💻 &nbsp; Building full-stack and spatial applications | <img src="https://img.shields.io/badge/BUILDING-0F172A?style=flat-square&labelColor=8B5CF6" alt="Building" /> |
 | 🧠 &nbsp; Sharpening DSA and system design fundamentals | <img src="https://img.shields.io/badge/LEARNING-0F172A?style=flat-square&labelColor=3B82F6" alt="Learning" /> |
 | 📊 &nbsp; Practicing data analytics and dashboard design | <img src="https://img.shields.io/badge/EXPLORING-0F172A?style=flat-square&labelColor=00F5D4" alt="Exploring" /> |
 | 🏁 &nbsp; Competing in hackathons and shipping prototypes | <img src="https://img.shields.io/badge/SHIPPING-0F172A?style=flat-square&labelColor=8B5CF6" alt="Shipping" /> |
 | 🤝 &nbsp; Collaborating on open and team projects | <img src="https://img.shields.io/badge/OPEN-0F172A?style=flat-square&labelColor=3B82F6" alt="Open to collaborate" /> |
+
+</div>
 
 <br/>
 <div align="center"><img src="assets/neon-divider.svg" width="100%" alt="" /></div>
