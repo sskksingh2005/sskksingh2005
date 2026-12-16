@@ -175,20 +175,24 @@
   <img src="https://img.shields.io/badge/%E2%9C%A6-A%20LITTLE%20ABOUT%20ME-0D1117?style=for-the-badge&labelColor=8B5CF6" alt="A Little About Me" />
 </p>
 <p align="center"><em>Shipping practical software, data-driven tools, and real-world builds.</em></p>
-<p align="center">
-  I'm <strong>Swapnil Singh</strong>, a B.Tech CSE student from Dehradun who enjoys turning practical problems into useful software. I build full-stack apps, spatial and backend systems, and data workflows through hands-on projects and hackathons.
-</p>
-<p align="center">
-  From connecting artisans with customers in <strong>Kalakriti+</strong> to mapping safer journeys with <strong>RaahPrahari</strong>, protecting reports in <strong>Sakshya</strong>, and exploring connected homes with <strong>HomeGenie</strong>, I like learning by building end to end.
-</p>
+<table align="center" width="100%" border="1" bordercolor="#3B82F6" cellpadding="16" cellspacing="0" bgcolor="#0F172A">
+  <tr>
+    <td>
+      <p align="center"><font color="#C9D1D9">I'm <strong><font color="#00F5D4">Swapnil Singh</font></strong>, a <strong><font color="#8B5CF6">B.Tech CSE</font></strong> student from <strong><font color="#3B82F6">Dehradun</font></strong> who enjoys turning practical problems into useful software. I build full-stack apps, spatial and backend systems, and data workflows through hands-on projects and hackathons.</font></p>
+      <p align="center"><font color="#C9D1D9">From connecting artisans with customers in <strong><font color="#8B5CF6">Kalakriti+</font></strong> to mapping safer journeys with <strong><font color="#3B82F6">RaahPrahari</font></strong>, protecting reports in <strong><font color="#00F5D4">Sakshya</font></strong>, and exploring connected homes with <strong><font color="#8B5CF6">HomeGenie</font></strong>, I like learning by building end to end.</font></p>
+    </td>
+  </tr>
+</table>
 
-| CURRENTLY |
-|:--:|
-| Building full-stack and spatial applications |
-| Sharpening DSA and system design fundamentals |
-| Practicing data analytics and dashboard design |
-| Competing in hackathons and shipping prototypes |
-| Collaborating on open and team projects |
+<br/>
+
+| CURRENTLY | FOCUS |
+|:--|:--:|
+| 💻 &nbsp; Building full-stack and spatial applications | <img src="https://img.shields.io/badge/BUILDING-0F172A?style=flat-square&labelColor=8B5CF6" alt="Building" /> |
+| 🧠 &nbsp; Sharpening DSA and system design fundamentals | <img src="https://img.shields.io/badge/LEARNING-0F172A?style=flat-square&labelColor=3B82F6" alt="Learning" /> |
+| 📊 &nbsp; Practicing data analytics and dashboard design | <img src="https://img.shields.io/badge/EXPLORING-0F172A?style=flat-square&labelColor=00F5D4" alt="Exploring" /> |
+| 🏁 &nbsp; Competing in hackathons and shipping prototypes | <img src="https://img.shields.io/badge/SHIPPING-0F172A?style=flat-square&labelColor=8B5CF6" alt="Shipping" /> |
+| 🤝 &nbsp; Collaborating on open and team projects | <img src="https://img.shields.io/badge/OPEN-0F172A?style=flat-square&labelColor=3B82F6" alt="Open to collaborate" /> |
 
 <br/>
 <div align="center"><img src="assets/neon-divider.svg" width="100%" alt="" /></div>
@@ -202,11 +206,11 @@
   <img src="https://img.shields.io/badge/%E2%9C%A6-THINGS%20I%20LOVE-0D1117?style=for-the-badge&labelColor=3B82F6" alt="Things I Love" />
 </p>
 <div align="center">
-  <img src="https://img.shields.io/badge/FULL--STACK%20DEV-0F172A?style=for-the-badge&labelColor=8B5CF6" alt="Full-stack development" />
-  <img src="https://img.shields.io/badge/DATA%20%26%20ANALYTICS-0F172A?style=for-the-badge&labelColor=3B82F6" alt="Data and analytics" />
-  <img src="https://img.shields.io/badge/HACKATHONS-0F172A?style=for-the-badge&labelColor=00F5D4" alt="Hackathons" />
-  <img src="https://img.shields.io/badge/SYSTEM%20DESIGN-0F172A?style=for-the-badge&labelColor=8B5CF6" alt="System design" />
-  <img src="https://img.shields.io/badge/OPEN%20COLLABORATION-0F172A?style=for-the-badge&labelColor=3B82F6" alt="Open collaboration" />
+  <img src="https://img.shields.io/badge/FULL--STACK%20DEV-0F172A?style=for-the-badge&labelColor=8B5CF6&color=161B22" alt="Full-stack development" />
+  <img src="https://img.shields.io/badge/DATA%20%26%20ANALYTICS-0F172A?style=for-the-badge&labelColor=3B82F6&color=161B22" alt="Data and analytics" />
+  <img src="https://img.shields.io/badge/HACKATHONS-0F172A?style=for-the-badge&labelColor=00BFA8&color=161B22" alt="Hackathons" />
+  <img src="https://img.shields.io/badge/SYSTEM%20DESIGN-0F172A?style=for-the-badge&labelColor=8B5CF6&color=161B22" alt="System design" />
+  <img src="https://img.shields.io/badge/OPEN%20COLLABORATION-0F172A?style=for-the-badge&labelColor=3B82F6&color=161B22" alt="Open collaboration" />
 </div>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=16&amp;duration=3200&amp;pause=900&amp;color=00F5D4&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=42&amp;repeat=true&amp;background=00000000&amp;lines=Build+with+purpose;Learn+by+shipping;Make+the+next+idea+real" alt="Build with purpose, learn by shipping, make the next idea real." />
@@ -220,6 +224,6 @@
 <p align="center"><strong>Thanks for stopping by my corner of GitHub.</strong></p>
 <p align="center"><em>Built with curiosity, late-night debugging, and clean code.</em></p>
 <div align="center">
-  <a href="https://github.com/sskksingh2005"><img src="https://img.shields.io/badge/KEEP%20BUILDING-0F172A?style=for-the-badge&labelColor=8B5CF6" alt="Keep building" /></a>
-  <a href="https://github.com/sskksingh2005?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20REPOS-0F172A?style=for-the-badge&labelColor=3B82F6" alt="Explore repositories" /></a>
+  <a href="https://github.com/sskksingh2005"><img src="https://img.shields.io/badge/KEEP%20BUILDING-0F172A?style=for-the-badge&labelColor=8B5CF6&color=161B22" alt="Keep building" /></a>
+  <a href="https://github.com/sskksingh2005?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20REPOS-0F172A?style=for-the-badge&labelColor=3B82F6&color=161B22" alt="Explore repositories" /></a>
 </div>

@@ -16,26 +16,58 @@
       <stop offset="0" stop-color="#0D1117"/>
       <stop offset="1" stop-color="#111827"/>
     </linearGradient>
+    <radialGradient id="screenGlow">
+      <stop offset="0" stop-color="#00F5D4" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
   </defs>
   <rect x="1" y="1" width="958" height="248" rx="22" fill="url(#backdrop)" stroke="url(#neon)" stroke-opacity=".65"/>
-  <circle cx="750" cy="69" r="52" fill="#3B82F6" opacity=".08"/>
-  <circle cx="220" cy="90" r="62" fill="#8B5CF6" opacity=".09"/>
+  <circle cx="750" cy="69" r="52" fill="#3B82F6" opacity=".08">
+    <animate attributeName="opacity" values=".05;.12;.05" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="220" cy="90" r="62" fill="#8B5CF6" opacity=".09">
+    <animate attributeName="opacity" values=".05;.12;.05" dur="7s" repeatCount="indefinite"/>
+  </circle>
   <path d="M56 202H904" stroke="url(#neon)" stroke-width="2" opacity=".7"/>
   <path d="M92 207H870L827 231H136Z" fill="#111827" stroke="#3B82F6" stroke-opacity=".55"/>
   <path d="M305 70Q305 61 314 61H632Q641 61 641 70V177H305Z" fill="#0D1117" stroke="#8B5CF6" stroke-width="2"/>
   <rect x="318" y="73" width="310" height="91" rx="4" fill="url(#screen)"/>
+  <rect x="318" y="73" width="310" height="91" rx="4" fill="url(#screenGlow)">
+    <animate attributeName="opacity" values=".45;.9;.45" dur="4s" repeatCount="indefinite"/>
+  </rect>
   <path d="M337 94H422M337 109H471M337 124H450M337 139H405" stroke="#00F5D4" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <rect x="410" y="135" width="3" height="10" rx="1" fill="#00F5D4">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
   <circle cx="585" cy="95" r="18" fill="#8B5CF6" opacity=".26"/>
+  <circle cx="585" cy="95" r="25" fill="#8B5CF6" opacity=".12" filter="url(#softGlow)">
+    <animate attributeName="opacity" values=".05;.2;.05" dur="5s" repeatCount="indefinite"/>
+  </circle>
   <path d="M285 177H661L644 190H302Z" fill="#111827" stroke="#3B82F6" stroke-opacity=".65"/>
   <rect x="430" y="178" width="86" height="3" rx="2" fill="#00F5D4" opacity=".8"/>
   <path d="M193 75L221 75L244 122L223 132Z" fill="#111827" stroke="#3B82F6" stroke-width="2"/>
   <path d="M205 78L229 124" stroke="#8B5CF6" stroke-width="4" stroke-linecap="round"/>
   <path d="M232 124L275 124L265 142H241Z" fill="#111827" stroke="#00F5D4" stroke-width="2"/>
+  <path d="M241 137L247 124H260L267 137Z" fill="#00F5D4" opacity=".13">
+    <animate attributeName="opacity" values=".08;.22;.08" dur="4.5s" repeatCount="indefinite"/>
+  </path>
   <path d="M250 143V193M228 197H273" stroke="#8B5CF6" stroke-width="4" stroke-linecap="round"/>
   <path d="M740 192V136M740 161Q711 146 706 128Q733 128 740 151M740 151Q749 124 777 122Q774 148 740 161M740 177Q717 169 713 153Q733 151 740 166M740 167Q755 146 773 148Q769 165 740 177" fill="#111827" stroke="#00F5D4" stroke-opacity=".8" stroke-width="2"/>
   <path d="M712 193H769L761 211H720Z" fill="#111827" stroke="#3B82F6" stroke-width="2"/>
-  <circle cx="813" cy="78" r="4" fill="#00F5D4"/>
-  <circle cx="836" cy="98" r="3" fill="#8B5CF6"/>
-  <circle cx="124" cy="98" r="3" fill="#3B82F6"/>
-  <circle cx="159" cy="58" r="4" fill="#00F5D4"/>
+  <g fill="#00F5D4">
+    <circle cx="813" cy="78" r="3"><animate attributeName="cy" values="82;70;82" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".25;1;.25" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="124" cy="98" r="2.5" fill="#3B82F6"><animate attributeName="cy" values="104;90;104" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".2;.9;.2" dur="6s" repeatCount="indefinite"/></circle>
+    <circle cx="159" cy="58" r="3" fill="#00F5D4"><animate attributeName="cy" values="64;51;64" dur="5.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".2;.9;.2" dur="5.5s" repeatCount="indefinite"/></circle>
+    <circle cx="836" cy="98" r="2.5" fill="#8B5CF6"><animate attributeName="cy" values="104;91;104" dur="6.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".2;.9;.2" dur="6.5s" repeatCount="indefinite"/></circle>
+  </g>
+  <g transform="translate(704 28)">
+    <rect width="190" height="28" rx="14" fill="#0F172A" stroke="url(#neon)" stroke-opacity=".8"/>
+    <circle cx="16" cy="14" r="4" fill="#00F5D4">
+      <animate attributeName="opacity" values="1;.35;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="29" y="18" fill="#C9D1D9" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1">LIVE BUILD MODE</text>
+  </g>
 </svg>
