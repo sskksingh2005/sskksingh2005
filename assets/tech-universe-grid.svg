@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="244" viewBox="0 0 960 244" role="img" aria-labelledby="title desc">
+  <title id="title">My Tech Universe</title>
+  <desc id="desc">Sixteen dark cyber tiles with monogram icons, arranged in two balanced rows of eight.</desc>
+  <defs>
+    <linearGradient id="neon" x1="0" x2="1">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset=".52" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#00F5D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="244" rx="18" fill="#0D1117"/>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(12 12)" color="#8B5CF6">
+      <rect width="108" height="102" rx="12" fill="#111827" stroke="#8B5CF6" stroke-opacity=".62"/>
+      <rect x="34" y="12" width="40" height="40" rx="11" fill="#8B5CF6" fill-opacity=".12" stroke="#8B5CF6" stroke-opacity=".55"/>
+      <text x="54" y="38" fill="#C4B5FD" font-size="17" font-weight="700">J</text>
+      <text x="54" y="75" fill="#E5E7EB" font-size="11" font-weight="700" letter-spacing=".8">JAVA</text>
+      <path d="M37 89H71" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(130 12)" color="#3B82F6">
+      <rect width="108" height="102" rx="12" fill="#111827" stroke="#3B82F6" stroke-opacity=".62"/>
+      <rect x="34" y="12" width="40" height="40" rx="11" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".55"/>
+      <text x="54" y="38" fill="#93C5FD" font-size="16" font-weight="700">Py</text>
+      <text x="54" y="75" fill="#E5E7EB" font-size="11" font-weight="700" letter-spacing=".8">PYTHON</text>
+      <path d="M37 89H71" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(248 12)" color="#8B5CF6">
+      <rect width="108" height="102" rx="12" fill="#111827" stroke="#8B5CF6" stroke-opacity=".62"/>
+      <rect x="34" y="12" width="40" height="40" rx="11" fill="#8B5CF6" fill-opacity=".12" stroke="#8B5CF6" stroke-opacity=".55"/>
+      <text x="54" y="38" fill="#C4B5FD" font-size="13" font-weight="700">C++</text>
+      <text x="54" y="75" fill="#E5E7EB" font-size="11" font-weight="700" letter-spacing=".8">C++</text>
+      <path d="M37 89H71" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(366 12)" color="#00F5D4">
+      <rect width="108" height="102" rx="12" fill="#111827" stroke="#00F5D4" stroke-opacity=".58"/>
+      <rect x="34" y="12" width="40" height="40" rx="11" fill="#00F5D4" fill-opacity=".1" stroke="#00F5D4" stroke-opacity=".5"/>
+      <text x="54" y="38" fill="#67F5DF" font-size="15" font-weight="700">JS</text>
+      <text x="54" y="75" fill="#E5E7EB" font-size="9.5" font-weight="700" letter-spacing=".35">JAVASCRIPT</text>
+      <path d="M37 89H71" stroke="#00F5D4" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(484 12)" color="#3B82F6">
+      <rect width="108" height="102" rx="12" fill="#111827" stroke="#3B82F6" stroke-opacity=".62"/>
+      <rect x="34" y="12" width="40" height="40" rx="11" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".55"/>
+      <text x="54" y="38" fill="#93C5FD" font-size="14" font-weight="700">TS</text>
+      <text x="54" y="75" fill="#E5E7EB" font-size="9.5" font-weight="700" letter-spacing=".35">TYPESCRIPT</text>
+      <path d="M37 89H71" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(602 12)" color="#8B5CF6">
+      <rect width="108" height="102" rx="12" fill="#111827" stroke="#8B5CF6" stroke-opacity=".62"/>
+      <rect x="34" y="12" width="40" height="40" rx="11" fill="#8B5CF6" fill-opacity=".12" stroke="#8B5CF6" stroke-opacity=".55"/>
+      <text x="54" y="38" fill="#C4B5FD" font-size="17" font-weight="700">R</text>
+      <text x="54" y="75" fill="#E5E7EB" font-size="11" font-weight="700" letter-spacing=".8">REACT</text>
+      <path d="M37 89H71" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(720 12)" color="#3B82F6">
+      <rect width="108" height="102" rx="12" fill="#111827" stroke="#3B82F6" stroke-opacity=".62"/>
+      <rect x="34" y="12" width="40" height="40" rx="11" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".55"/>
+      <text x="54" y="38" fill="#93C5FD" font-size="17" font-weight="700">V</text>
+      <text x="54" y="75" fill="#E5E7EB" font-size="11" font-weight="700" letter-spacing=".8">VITE</text>
+      <path d="M37 89H71" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(838 12)" color="#00F5D4">
+      <rect width="108" height="102" rx="12" fill="#111827" stroke="#00F5D4" stroke-opacity=".58"/>
+      <rect x="34" y="12" width="40" height="40" rx="11" fill="#00F5D4" fill-opacity=".1" stroke="#00F5D4" stroke-opacity=".5"/>
+      <text x="54" y="38" fill="#67F5DF" font-size="17" font-weight="700">N</text>
+      <text x="54" y="75" fill="#E5E7EB" font-size="9.5" font-weight="700" letter-spacing=".35">NODE.JS</text>
+      <path d="M37 89H71" stroke="#00F5D4" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(12 130)" color="#3B82F6">
+      <rect width="108" height="102" rx="12" fill="#111827" stroke="#3B82F6" stroke-opacity=".62"/>
+      <rect x="34" y="12" width="40" height="40" rx="11" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".55"/>
+      <text x="54" y="38" fill="#93C5FD" font-size="13" font-weight="700">PG</text>
+      <text x="54" y="75" fill="#E5E7EB" font-size="9" font-weight="700" letter-spacing=".2">POSTGRESQL</text>
+      <path d="M37 89H71" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(130 130)" color="#00F5D4">
+      <rect width="108" height="102" rx="12" fill="#111827" stroke="#00F5D4" stroke-opacity=".58"/>
+      <rect x="34" y="12" width="40" height="40" rx="11" fill="#00F5D4" fill-opacity=".1" stroke="#00F5D4" stroke-opacity=".5"/>
+      <text x="54" y="38" fill="#67F5DF" font-size="11" font-weight="700">GIS</text>
+      <text x="54" y="75" fill="#E5E7EB" font-size="10" font-weight="700" letter-spacing=".5">POSTGIS</text>
+      <path d="M37 89H71" stroke="#00F5D4" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(248 130)" color="#8B5CF6">
+      <rect width="108" height="102" rx="12" fill="#111827" stroke="#8B5CF6" stroke-opacity=".62"/>
+      <rect x="34" y="12" width="40" height="40" rx="11" fill="#8B5CF6" fill-opacity=".12" stroke="#8B5CF6" stroke-opacity=".55"/>
+      <text x="54" y="38" fill="#C4B5FD" font-size="12" font-weight="700">SB</text>
+      <text x="54" y="75" fill="#E5E7EB" font-size="10" font-weight="700" letter-spacing=".5">SUPABASE</text>
+      <path d="M37 89H71" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(366 130)" color="#3B82F6">
+      <rect width="108" height="102" rx="12" fill="#111827" stroke="#3B82F6" stroke-opacity=".62"/>
+      <rect x="34" y="12" width="40" height="40" rx="11" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".55"/>
+      <text x="54" y="38" fill="#93C5FD" font-size="12" font-weight="700">TW</text>
+      <text x="54" y="75" fill="#E5E7EB" font-size="8.5" font-weight="700" letter-spacing=".1">TAILWIND CSS</text>
+      <path d="M37 89H71" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(484 130)" color="#8B5CF6">
+      <rect width="108" height="102" rx="12" fill="#111827" stroke="#8B5CF6" stroke-opacity=".62"/>
+      <rect x="34" y="12" width="40" height="40" rx="11" fill="#8B5CF6" fill-opacity=".12" stroke="#8B5CF6" stroke-opacity=".55"/>
+      <text x="54" y="38" fill="#C4B5FD" font-size="11" font-weight="700">GIT</text>
+      <text x="54" y="75" fill="#E5E7EB" font-size="11" font-weight="700" letter-spacing=".8">GIT</text>
+      <path d="M37 89H71" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(602 130)" color="#00F5D4">
+      <rect width="108" height="102" rx="12" fill="#111827" stroke="#00F5D4" stroke-opacity=".58"/>
+      <rect x="34" y="12" width="40" height="40" rx="11" fill="#00F5D4" fill-opacity=".1" stroke="#00F5D4" stroke-opacity=".5"/>
+      <text x="54" y="38" fill="#67F5DF" font-size="13" font-weight="700">DK</text>
+      <text x="54" y="75" fill="#E5E7EB" font-size="11" font-weight="700" letter-spacing=".8">DOCKER</text>
+      <path d="M37 89H71" stroke="#00F5D4" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(720 130)" color="#3B82F6">
+      <rect width="108" height="102" rx="12" fill="#111827" stroke="#3B82F6" stroke-opacity=".62"/>
+      <rect x="34" y="12" width="40" height="40" rx="11" fill="#3B82F6" fill-opacity=".12" stroke="#3B82F6" stroke-opacity=".55"/>
+      <text x="54" y="38" fill="#93C5FD" font-size="13" font-weight="700">BI</text>
+      <text x="54" y="75" fill="#E5E7EB" font-size="9.5" font-weight="700" letter-spacing=".35">POWER BI</text>
+      <path d="M37 89H71" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(838 130)" color="#8B5CF6">
+      <rect width="108" height="102" rx="12" fill="#111827" stroke="#8B5CF6" stroke-opacity=".62"/>
+      <rect x="34" y="12" width="40" height="40" rx="11" fill="#8B5CF6" fill-opacity=".12" stroke="#8B5CF6" stroke-opacity=".55"/>
+      <text x="54" y="38" fill="#C4B5FD" font-size="12" font-weight="700">VS</text>
+      <text x="54" y="75" fill="#E5E7EB" font-size="9.5" font-weight="700" letter-spacing=".35">VS CODE</text>
+      <path d="M37 89H71" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

@@ -102,23 +102,7 @@
 <p align="center"><em>Languages, frameworks, databases, and cloud tools in my daily workflow.</em></p>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Java-111827?style=for-the-badge&logo=openjdk&logoColor=white&color=8B5CF6" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=white&color=3B82F6" alt="Python" />
-  <img src="https://img.shields.io/badge/C%2B%2B-111827?style=for-the-badge&logo=cplusplus&logoColor=white&color=8B5CF6" alt="C++" />
-  <img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=111827&color=00F5D4" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=white&color=3B82F6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=white&color=8B5CF6" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-111827?style=for-the-badge&logo=vite&logoColor=white&color=3B82F6" alt="Vite" />
-  <img src="https://img.shields.io/badge/Node.js-111827?style=for-the-badge&logo=nodedotjs&logoColor=white&color=8B5CF6" alt="Node.js" />
-  <br/>
-  <img src="https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql&logoColor=white&color=3B82F6" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/PostGIS-111827?style=for-the-badge&logo=postgresql&logoColor=white&color=8B5CF6" alt="PostGIS" />
-  <img src="https://img.shields.io/badge/Supabase-111827?style=for-the-badge&logo=supabase&logoColor=white&color=00F5D4" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-111827?style=for-the-badge&logo=tailwindcss&logoColor=white&color=3B82F6" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=white&color=8B5CF6" alt="Git" />
-  <img src="https://img.shields.io/badge/Docker-111827?style=for-the-badge&logo=docker&logoColor=white&color=3B82F6" alt="Docker" />
-  <img src="https://img.shields.io/badge/Power_BI-111827?style=for-the-badge&logo=powerbi&logoColor=111827&color=00F5D4" alt="Power BI" />
-  <img src="https://img.shields.io/badge/VS_Code-111827?style=for-the-badge&logo=visualstudiocode&logoColor=white&color=8B5CF6" alt="Visual Studio Code" />
+  <img src="assets/tech-universe-grid.svg" width="100%" alt="Sixteen technology tiles in two rows: Java, Python, C++, JavaScript, TypeScript, React, Vite, Node.js, PostgreSQL, PostGIS, Supabase, Tailwind CSS, Git, Docker, Power BI, and VS Code." />
 </div>
 
 <br/>
@@ -130,17 +114,7 @@
   <img src="https://img.shields.io/badge/%E2%9C%A6-SKILLS%20%26%20SUPERPOWERS-0D1117?style=for-the-badge&labelColor=3B82F6" alt="Skills and Superpowers" />
 </p>
 <div align="center">
-  <img src="https://img.shields.io/badge/FULL--STACK%20WEB-0F172A?style=for-the-badge&labelColor=8B5CF6" alt="Full-stack web" />
-  <img src="https://img.shields.io/badge/BACKEND%20%26%20POSTGIS-0F172A?style=for-the-badge&labelColor=3B82F6" alt="Backend and PostGIS" />
-  <img src="https://img.shields.io/badge/DATA%20ANALYTICS-0F172A?style=for-the-badge&labelColor=00F5D4" alt="Data analytics" />
-  <br/>
-  <img src="https://img.shields.io/badge/PROBLEM%20SOLVING-0F172A?style=for-the-badge&labelColor=3B82F6" alt="Problem solving" />
-  <img src="https://img.shields.io/badge/SYSTEM%20DESIGN-0F172A?style=for-the-badge&labelColor=8B5CF6" alt="System design" />
-  <img src="https://img.shields.io/badge/SQL%20%26%20DATABASES-0F172A?style=for-the-badge&labelColor=00F5D4" alt="SQL and databases" />
-  <br/>
-  <img src="https://img.shields.io/badge/UI%20%26%20PROTOTYPING-0F172A?style=for-the-badge&labelColor=8B5CF6" alt="UI and prototyping" />
-  <img src="https://img.shields.io/badge/HACKATHONS-0F172A?style=for-the-badge&labelColor=3B82F6" alt="Hackathons" />
-  <img src="https://img.shields.io/badge/COLLABORATION-0F172A?style=for-the-badge&labelColor=00F5D4" alt="Collaboration" />
+  <img src="assets/skills-superpowers-grid.svg" width="100%" alt="Nine cyber skill cards in three rows: Full-stack web, Backend and PostGIS, Data analytics, Problem solving, System design, SQL and databases, UI and prototyping, Hackathons, and Collaboration." />
 </div>
 
 <br/>

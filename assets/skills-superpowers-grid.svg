@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="226" viewBox="0 0 960 226" role="img" aria-labelledby="title desc">
+  <title id="title">Skills and Superpowers</title>
+  <desc id="desc">Nine dark cyber skill cards arranged in three centered rows of three.</desc>
+  <defs>
+    <linearGradient id="neon" x1="0" x2="1">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset=".52" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#00F5D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="226" rx="18" fill="#0D1117"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <g transform="translate(18 10)">
+      <rect width="296" height="58" rx="14" fill="#111827" stroke="#8B5CF6" stroke-opacity=".72"/>
+      <rect x="12" y="11" width="36" height="36" rx="10" fill="#8B5CF6" fill-opacity=".14" stroke="#8B5CF6" stroke-opacity=".75"/>
+      <path d="M22 30h16M30 22v16" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round"/>
+      <text x="61" y="35" fill="#E5E7EB" font-size="13" font-weight="700" letter-spacing=".65">FULL-STACK WEB</text>
+      <path d="M263 29h17" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(332 10)">
+      <rect width="296" height="58" rx="14" fill="#111827" stroke="#3B82F6" stroke-opacity=".72"/>
+      <rect x="12" y="11" width="36" height="36" rx="10" fill="#3B82F6" fill-opacity=".14" stroke="#3B82F6" stroke-opacity=".75"/>
+      <path d="M21 25l9-5 9 5v10l-9 5-9-5zM30 20v20" fill="none" stroke="#93C5FD" stroke-width="1.6" stroke-linejoin="round"/>
+      <text x="61" y="35" fill="#E5E7EB" font-size="11.5" font-weight="700" letter-spacing=".45">BACKEND &amp; POSTGIS</text>
+      <path d="M263 29h17" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(646 10)">
+      <rect width="296" height="58" rx="14" fill="#111827" stroke="#00F5D4" stroke-opacity=".68"/>
+      <rect x="12" y="11" width="36" height="36" rx="10" fill="#00F5D4" fill-opacity=".1" stroke="#00F5D4" stroke-opacity=".7"/>
+      <path d="M21 38V28M29 38V21M37 38V25" stroke="#67F5DF" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="61" y="35" fill="#E5E7EB" font-size="13" font-weight="700" letter-spacing=".65">DATA ANALYTICS</text>
+      <path d="M263 29h17" stroke="#00F5D4" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(18 84)">
+      <rect width="296" height="58" rx="14" fill="#111827" stroke="#3B82F6" stroke-opacity=".72"/>
+      <rect x="12" y="11" width="36" height="36" rx="10" fill="#3B82F6" fill-opacity=".14" stroke="#3B82F6" stroke-opacity=".75"/>
+      <path d="M21 29l6 6 12-14" fill="none" stroke="#93C5FD" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="61" y="35" fill="#E5E7EB" font-size="12" font-weight="700" letter-spacing=".55">PROBLEM SOLVING</text>
+      <path d="M263 29h17" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(332 84)">
+      <rect width="296" height="58" rx="14" fill="#111827" stroke="#8B5CF6" stroke-opacity=".72"/>
+      <rect x="12" y="11" width="36" height="36" rx="10" fill="#8B5CF6" fill-opacity=".14" stroke="#8B5CF6" stroke-opacity=".75"/>
+      <path d="M20 37V22h20v15M18 40h24M25 28h10M25 32h7" fill="none" stroke="#C4B5FD" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="61" y="35" fill="#E5E7EB" font-size="13" font-weight="700" letter-spacing=".65">SYSTEM DESIGN</text>
+      <path d="M263 29h17" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(646 84)">
+      <rect width="296" height="58" rx="14" fill="#111827" stroke="#00F5D4" stroke-opacity=".68"/>
+      <rect x="12" y="11" width="36" height="36" rx="10" fill="#00F5D4" fill-opacity=".1" stroke="#00F5D4" stroke-opacity=".7"/>
+      <ellipse cx="30" cy="21" rx="9" ry="3.5" fill="none" stroke="#67F5DF" stroke-width="1.6"/>
+      <path d="M21 21v14c0 2 4 4 9 4s9-2 9-4V21M21 28c0 2 4 4 9 4s9-2 9-4" fill="none" stroke="#67F5DF" stroke-width="1.6"/>
+      <text x="61" y="35" fill="#E5E7EB" font-size="11.5" font-weight="700" letter-spacing=".4">SQL &amp; DATABASES</text>
+      <path d="M263 29h17" stroke="#00F5D4" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(18 158)">
+      <rect width="296" height="58" rx="14" fill="#111827" stroke="#8B5CF6" stroke-opacity=".72"/>
+      <rect x="12" y="11" width="36" height="36" rx="10" fill="#8B5CF6" fill-opacity=".14" stroke="#8B5CF6" stroke-opacity=".75"/>
+      <path d="M21 21h18v14H21zM25 39h10M30 35v4" fill="none" stroke="#C4B5FD" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="61" y="35" fill="#E5E7EB" font-size="11.5" font-weight="700" letter-spacing=".4">UI &amp; PROTOTYPING</text>
+      <path d="M263 29h17" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(332 158)">
+      <rect width="296" height="58" rx="14" fill="#111827" stroke="#3B82F6" stroke-opacity=".72"/>
+      <rect x="12" y="11" width="36" height="36" rx="10" fill="#3B82F6" fill-opacity=".14" stroke="#3B82F6" stroke-opacity=".75"/>
+      <path d="M30 20l2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" fill="none" stroke="#93C5FD" stroke-width="1.5" stroke-linejoin="round"/>
+      <text x="61" y="35" fill="#E5E7EB" font-size="13" font-weight="700" letter-spacing=".65">HACKATHONS</text>
+      <path d="M263 29h17" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(646 158)">
+      <rect width="296" height="58" rx="14" fill="#111827" stroke="#00F5D4" stroke-opacity=".68"/>
+      <rect x="12" y="11" width="36" height="36" rx="10" fill="#00F5D4" fill-opacity=".1" stroke="#00F5D4" stroke-opacity=".7"/>
+      <circle cx="25" cy="26" r="4" fill="none" stroke="#67F5DF" stroke-width="1.6"/>
+      <circle cx="35" cy="26" r="4" fill="none" stroke="#67F5DF" stroke-width="1.6"/>
+      <path d="M18 38c1-5 4-7 7-7s6 2 7 7M29 38c1-5 4-7 7-7s6 2 7 7" fill="none" stroke="#67F5DF" stroke-width="1.6" stroke-linecap="round"/>
+      <text x="61" y="35" fill="#E5E7EB" font-size="13" font-weight="700" letter-spacing=".65">COLLABORATION</text>
+      <path d="M263 29h17" stroke="#00F5D4" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
