@@ -21,12 +21,11 @@
     <g transform="translate(14 14)">
       <rect width="459" height="92" rx="16" fill="#111827" stroke="#8B5CF6" stroke-opacity=".52"/>
       <path d="M1 16V4q0-3 3-3h104" fill="none" stroke="url(#violetBlue)" stroke-width="3" stroke-linecap="round"/>
-      <g transform="translate(22 26)" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="translate(62 26)" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <path d="m10 2-8 12 8 12M25 2l8 12-8 12M21 1l-7 27"/>
       </g>
-      <text x="72" y="43" fill="#E5E7EB" font-size="17" font-weight="700" letter-spacing=".7">FULL-STACK WEB</text>
-      <text x="72" y="65" fill="#9CA3AF" font-size="11.5">Interfaces / APIs / end-to-end builds</text>
-      <path d="M405 46h24m-7-7 7 7-7 7" fill="none" stroke="#8B5CF6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="112" y="43" fill="#E5E7EB" font-size="17" font-weight="700" letter-spacing=".7">FULL-STACK WEB</text>
+      <text x="112" y="65" fill="#9CA3AF" font-size="11.5">Interfaces / APIs / end-to-end builds</text>
       <circle cx="433" cy="20" r="3" fill="#8B5CF6">
         <animate attributeName="opacity" values=".4;1;.4" dur="2.4s" repeatCount="indefinite"/>
       </circle>
@@ -34,13 +33,12 @@
     <g transform="translate(487 14)">
       <rect width="459" height="92" rx="16" fill="#111827" stroke="#3B82F6" stroke-opacity=".52"/>
       <path d="M1 16V4q0-3 3-3h104" fill="none" stroke="url(#blueCyan)" stroke-width="3" stroke-linecap="round"/>
-      <g transform="translate(22 24)" fill="none" stroke="#3B82F6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="translate(62 24)" fill="none" stroke="#3B82F6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
         <path d="m18 1 15 8v16l-15 8L3 25V9zM18 1v16m15-8-15 8L3 9"/>
         <circle cx="18" cy="17" r="3"/>
       </g>
-      <text x="72" y="43" fill="#E5E7EB" font-size="17" font-weight="700" letter-spacing=".55">BACKEND &amp; POSTGIS</text>
-      <text x="72" y="65" fill="#9CA3AF" font-size="11.5">Data services / spatial queries / PostgreSQL</text>
-      <path d="M405 46h24m-7-7 7 7-7 7" fill="none" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="112" y="43" fill="#E5E7EB" font-size="17" font-weight="700" letter-spacing=".55">BACKEND &amp; POSTGIS</text>
+      <text x="112" y="65" fill="#9CA3AF" font-size="11.5">Data services / spatial queries / PostgreSQL</text>
       <circle cx="433" cy="20" r="3" fill="#00F5D4">
         <animate attributeName="opacity" values=".4;1;.4" dur="2.8s" repeatCount="indefinite"/>
       </circle>
