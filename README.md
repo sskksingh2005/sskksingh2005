@@ -95,9 +95,9 @@
 </div>
 <br/>
 
-<!-- ============ 5. MY TECH UNIVERSE ============ -->
+<!-- ============ 5. STACK & TOOLING ============ -->
 <p align="center">
-  <img src="https://img.shields.io/badge/%E2%9C%A6-MY%20TECH%20UNIVERSE-0D1117?style=for-the-badge&labelColor=8B5CF6" alt="My Tech Universe" />
+  <img src="assets/stack-tooling-header.svg" width="360" alt="Stack and Tooling" />
 </p>
 <p align="center"><em>Languages, frameworks, databases, and cloud tools in my daily workflow.</em></p>
 
@@ -109,9 +109,9 @@
 <div align="center"><img src="assets/neon-divider.svg" width="100%" alt="" /></div>
 <br/>
 
-<!-- ============ 6. SKILLS & SUPERPOWERS ============ -->
+<!-- ============ 6. CAPABILITIES & CRAFT ============ -->
 <p align="center">
-  <img src="https://img.shields.io/badge/%E2%9C%A6-SKILLS%20%26%20SUPERPOWERS-0D1117?style=for-the-badge&labelColor=3B82F6" alt="Skills and Superpowers" />
+  <img src="assets/capabilities-craft-header.svg" width="360" alt="Capabilities and Craft" />
 </p>
 <div align="center">
   <img src="assets/skills-superpowers-bento.svg" width="100%" alt="Two featured capabilities, Full-stack Web and Backend and PostGIS, above staggered chips for Data Analytics, System Design, Problem Solving, SQL and Databases, UI and Prototyping, Hackathons, and Collaboration." />
@@ -121,9 +121,9 @@
 <div align="center"><img src="assets/neon-divider.svg" width="100%" alt="" /></div>
 <br/>
 
-<!-- ============ 7. CONTRIBUTION GARDEN ============ -->
+<!-- ============ 7. COMMIT PULSE ============ -->
 <p align="center">
-  <img src="https://img.shields.io/badge/%E2%9C%A6-CONTRIBUTION%20GARDEN-0D1117?style=for-the-badge&labelColor=00F5D4" alt="Contribution Garden" />
+  <img src="assets/commit-pulse-header.svg" width="360" alt="Commit Pulse" />
 </p>
 <p align="center"><em>Real GitHub contribution activity, animated into a snake. Inactive days stay empty.</em></p>
 <div align="center">
@@ -144,9 +144,9 @@
 <div align="center"><img src="assets/neon-divider.svg" width="100%" alt="" /></div>
 <br/>
 
-<!-- ============ 8. A LITTLE ABOUT ME ============ -->
+<!-- ============ 8. ORIGIN & BUILD LOG ============ -->
 <p align="center">
-  <img src="https://img.shields.io/badge/%E2%9C%A6-A%20LITTLE%20ABOUT%20ME-0D1117?style=for-the-badge&labelColor=8B5CF6" alt="A Little About Me" />
+  <img src="assets/origin-build-log-header.svg" width="360" alt="Origin and Build Log" />
 </p>
 <p align="center"><em>Shipping practical software, data-driven tools, and real-world builds.</em></p>
 <table align="center" width="100%" border="1" bordercolor="#3B82F6" cellpadding="16" cellspacing="0" bgcolor="#0F172A">
@@ -176,12 +176,12 @@
 <div align="center"><img src="assets/neon-divider.svg" width="100%" alt="" /></div>
 <br/>
 
-<!-- ============ 9. THINGS I LOVE ============ -->
+<!-- ============ 9. CRAFT & OBSESSIONS ============ -->
 <div align="center">
   <img src="assets/workspace-scene.svg" width="100%" alt="A dark neon workspace with a laptop, desk lamp, plant, and cyan-purple light." />
 </div>
 <p align="center">
-  <img src="https://img.shields.io/badge/%E2%9C%A6-THINGS%20I%20LOVE-0D1117?style=for-the-badge&labelColor=3B82F6" alt="Things I Love" />
+  <img src="assets/craft-obsessions-header.svg" width="360" alt="Craft and Obsessions" />
 </p>
 <div align="center">
   <img src="https://img.shields.io/badge/FULL--STACK%20DEV-0F172A?style=for-the-badge&labelColor=8B5CF6&color=161B22" alt="Full-stack development" />
