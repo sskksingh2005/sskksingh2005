@@ -7,54 +7,25 @@
   <br/>
   <h1>Swapnil Singh</h1>
   <p><strong>@sskksingh2005</strong></p>
-  <table align="center" border="0" cellpadding="0" cellspacing="8" bgcolor="#0D1117">
-    <tr>
-      <td>
-        <table width="200" border="1" bordercolor="#8B5CF6" cellpadding="0" cellspacing="0" bgcolor="#111827">
-          <tr><td height="3" bgcolor="#8B5CF6"></td></tr>
-          <tr><td align="center" bgcolor="#111827" height="48"><font color="#8B5CF6" size="2"><strong>01 / EDUCATION</strong></font><br/><strong>BTECH CSE</strong></td></tr>
-        </table>
-      </td>
-      <td>
-        <table width="200" border="1" bordercolor="#3B82F6" cellpadding="0" cellspacing="0" bgcolor="#111827">
-          <tr><td height="3" bgcolor="#3B82F6"></td></tr>
-          <tr><td align="center" bgcolor="#111827" height="48"><font color="#3B82F6" size="2"><strong>02 / ACADEMIC</strong></font><br/><strong>3RD YEAR STUDENT</strong></td></tr>
-        </table>
-      </td>
-      <td>
-        <table width="200" border="1" bordercolor="#00F5D4" cellpadding="0" cellspacing="0" bgcolor="#111827">
-          <tr><td height="3" bgcolor="#00F5D4"></td></tr>
-          <tr><td align="center" bgcolor="#111827" height="48"><font color="#00F5D4" size="2"><strong>03 / LOCATION</strong></font><br/><strong>LOCATION DEHRADUN</strong></td></tr>
-        </table>
-      </td>
-    </tr>
-  </table>
-  <p align="center">
-    <em>Crafting scalable web apps, smart AI workflows, and clean systems.</em>&nbsp;
-    <a href="https://github.com/sskksingh2005"><img src="https://komarev.com/ghpvc/?username=sskksingh2005&amp;label=PROFILE%20VISITORS&amp;labelColor=3B82F6&amp;color=00F5D4&amp;style=flat" alt="Profile Visitors" /></a>
+  <br/>
+  <p>
+    <img src="https://img.shields.io/badge/BTECH%20CSE-8B5CF6?style=flat" alt="BTECH CSE" />
+    <img src="https://img.shields.io/badge/3RD%20YEAR%20STUDENT-3B82F6?style=flat" alt="3RD YEAR STUDENT" />
+    <img src="https://img.shields.io/badge/LOCATION%20DEHRADUN-0891B2?style=flat&logo=googlemaps&logoColor=white" alt="LOCATION DEHRADUN" />
   </p>
-  <table align="center" border="0" cellpadding="0" cellspacing="8" bgcolor="#0D1117">
-    <tr>
-      <td>
-        <table border="1" bordercolor="#8B5CF6" cellpadding="3" cellspacing="0" bgcolor="#111827">
-          <tr><td height="2" bgcolor="#8B5CF6"></td></tr>
-          <tr><td align="center" bgcolor="#111827"><a href="mailto:swapnilsingh2005@gmail.com"><img src="https://img.shields.io/badge/EMAIL-7C3AED?style=flat&logo=gmail&logoColor=white" alt="EMAIL" /></a></td></tr>
-        </table>
-      </td>
-      <td>
-        <table border="1" bordercolor="#3B82F6" cellpadding="3" cellspacing="0" bgcolor="#111827">
-          <tr><td height="2" bgcolor="#3B82F6"></td></tr>
-          <tr><td align="center" bgcolor="#111827"><a href="https://www.linkedin.com/in/sskksingh"><img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=flat&logo=linkedin&logoColor=white" alt="LINKEDIN" /></a></td></tr>
-        </table>
-      </td>
-      <td>
-        <table border="1" bordercolor="#00F5D4" cellpadding="3" cellspacing="0" bgcolor="#111827">
-          <tr><td height="2" bgcolor="#00F5D4"></td></tr>
-          <tr><td align="center" bgcolor="#111827"><a href="https://github.com/sskksingh2005"><img src="https://img.shields.io/badge/GITHUB-06B6D4?style=flat&logo=github&logoColor=white" alt="GITHUB" /></a></td></tr>
-        </table>
-      </td>
-    </tr>
-  </table>
+  <br/>
+  <p><em>Crafting scalable web apps, smart AI workflows, and clean systems.</em></p>
+  <br/>
+  <p>
+    <a href="mailto:swapnilsingh2005@gmail.com"><img src="https://img.shields.io/badge/EMAIL-7C3AED?style=flat&logo=gmail&logoColor=white" alt="EMAIL" /></a>
+    <a href="https://www.linkedin.com/in/sskksingh"><img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=flat&logo=linkedin&logoColor=white" alt="LINKEDIN" /></a>
+    <a href="https://github.com/sskksingh2005"><img src="https://img.shields.io/badge/GITHUB-06B6D4?style=flat&logo=github&logoColor=white" alt="GITHUB" /></a>
+  </p>
+  <br/>
+  <p>
+    <a href="https://github.com/sskksingh2005"><img src="https://komarev.com/ghpvc/?username=sskksingh2005&amp;label=PROFILE%20VISITORS&amp;color=7C3AED&amp;style=flat" alt="Profile Visitors" /></a>
+  </p>
+  <br/>
   <p>
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=16&amp;duration=3500&amp;pause=1000&amp;color=00F5D4&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=45&amp;repeat=true&amp;background=00000000&amp;lines=Designing+sleek+UIs+that+feel+effortless%3BTurning+messy+data+into+clear+stories%3BBuilding+fast+backends+that+scale+smoothly%3BExperimenting+with+AI+ideas+until+they+click%3BSharpening+logic+through+daily+problem-solving" alt="Rotating phrases about design, data, backend systems, AI, and problem-solving" />
   </p>
