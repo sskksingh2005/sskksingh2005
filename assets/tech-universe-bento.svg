@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="424" viewBox="0 0 960 424" role="img" aria-labelledby="title desc">
+  <title id="title">My Tech Universe</title>
+  <desc id="desc">Four dark cyber domain pods grouping frontend, backend and spatial, programming languages, and operations and analytics technologies.</desc>
+  <defs>
+    <linearGradient id="violetBlue" x1="0" x2="1">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="blueCyan" x1="0" x2="1">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#00F5D4"/>
+    </linearGradient>
+    <linearGradient id="violetCyan" x1="0" x2="1">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset=".52" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#00F5D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="424" rx="18" fill="#0D1117"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <g transform="translate(14 14)">
+      <rect width="459" height="190" rx="16" fill="#111827" stroke="#8B5CF6" stroke-opacity=".38"/>
+      <path d="M16 1h427" stroke="url(#violetBlue)" stroke-width="3" stroke-linecap="round"/>
+      <g transform="translate(24 22)" fill="none" stroke="#8B5CF6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="1" y="1" width="30" height="26" rx="5"/>
+        <path d="M1 8h30M8 1v7M24 1v7M8 15h5M19 15h5M8 21h5"/>
+      </g>
+      <text x="70" y="42" fill="#E5E7EB" font-size="16" font-weight="700" letter-spacing=".8">CORE &amp; UI</text>
+      <text x="70" y="60" fill="#9CA3AF" font-size="10" letter-spacing="1.2">INTERFACES / TOOLING</text>
+      <circle cx="425" cy="31" r="3" fill="#8B5CF6">
+        <animate attributeName="opacity" values=".4;1;.4" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="437" cy="31" r="2" fill="#3B82F6" opacity=".8"/>
+      <g fill="#0D1117" stroke="#8B5CF6" stroke-opacity=".34">
+        <rect x="24" y="82" width="126" height="34" rx="9"/>
+        <rect x="166" y="82" width="126" height="34" rx="9"/>
+        <rect x="308" y="82" width="126" height="34" rx="9"/>
+        <rect x="95" y="130" width="126" height="34" rx="9"/>
+        <rect x="237" y="130" width="126" height="34" rx="9"/>
+      </g>
+      <g fill="#E5E7EB" font-size="12" font-weight="600" text-anchor="middle">
+        <text x="87" y="103">React</text>
+        <text x="229" y="103">TypeScript</text>
+        <text x="371" y="103">JavaScript</text>
+        <text x="158" y="151">Vite</text>
+        <text x="300" y="151">Tailwind CSS</text>
+      </g>
+      <path d="M24 177H434" stroke="#8B5CF6" stroke-opacity=".14"/>
+    </g>
+    <g transform="translate(487 14)">
+      <rect width="459" height="190" rx="16" fill="#111827" stroke="#3B82F6" stroke-opacity=".38"/>
+      <path d="M16 1h427" stroke="url(#blueCyan)" stroke-width="3" stroke-linecap="round"/>
+      <g transform="translate(24 20)" fill="none" stroke="#3B82F6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="16" cy="15" r="5"/>
+        <circle cx="3" cy="4" r="2.5"/>
+        <circle cx="29" cy="4" r="2.5"/>
+        <circle cx="3" cy="27" r="2.5"/>
+        <circle cx="29" cy="27" r="2.5"/>
+        <path d="m12 12-7-6m15 6 7-6m-15 12-7 6m15-6 7 6"/>
+      </g>
+      <text x="70" y="42" fill="#E5E7EB" font-size="16" font-weight="700" letter-spacing=".8">BACKEND &amp; SPATIAL</text>
+      <text x="70" y="60" fill="#9CA3AF" font-size="10" letter-spacing="1.2">SERVICES / GEO DATA</text>
+      <circle cx="425" cy="31" r="3" fill="#3B82F6">
+        <animate attributeName="opacity" values=".4;1;.4" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="437" cy="31" r="2" fill="#00F5D4" opacity=".8"/>
+      <g fill="#0D1117" stroke="#3B82F6" stroke-opacity=".34">
+        <rect x="24" y="82" width="126" height="34" rx="9"/>
+        <rect x="166" y="82" width="126" height="34" rx="9"/>
+        <rect x="308" y="82" width="126" height="34" rx="9"/>
+        <rect x="166" y="130" width="126" height="34" rx="9"/>
+      </g>
+      <g fill="#E5E7EB" font-size="12" font-weight="600" text-anchor="middle">
+        <text x="87" y="103">Node.js</text>
+        <text x="229" y="103">PostgreSQL</text>
+        <text x="371" y="103">PostGIS</text>
+        <text x="229" y="151">Supabase</text>
+      </g>
+      <path d="M24 177H434" stroke="#3B82F6" stroke-opacity=".14"/>
+    </g>
+    <g transform="translate(14 220)">
+      <rect width="459" height="190" rx="16" fill="#111827" stroke="#3B82F6" stroke-opacity=".38"/>
+      <path d="M16 1h427" stroke="url(#blueCyan)" stroke-width="3" stroke-linecap="round"/>
+      <g transform="translate(25 20)" fill="none" stroke="#00F5D4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M10 3 2 15l8 12M22 3l8 12-8 12M19 1l-6 28"/>
+      </g>
+      <text x="70" y="42" fill="#E5E7EB" font-size="16" font-weight="700" letter-spacing=".8">LANGUAGES</text>
+      <text x="70" y="60" fill="#9CA3AF" font-size="10" letter-spacing="1.2">FOUNDATIONS / LOGIC</text>
+      <circle cx="425" cy="31" r="3" fill="#3B82F6">
+        <animate attributeName="opacity" values=".4;1;.4" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="437" cy="31" r="2" fill="#00F5D4" opacity=".8"/>
+      <g fill="#0D1117" stroke="#3B82F6" stroke-opacity=".34">
+        <rect x="24" y="94" width="126" height="38" rx="10"/>
+        <rect x="166" y="94" width="126" height="38" rx="10"/>
+        <rect x="308" y="94" width="126" height="38" rx="10"/>
+      </g>
+      <g fill="#E5E7EB" font-size="13" font-weight="600" text-anchor="middle">
+        <text x="87" y="118">Python</text>
+        <text x="229" y="118">Java</text>
+        <text x="371" y="118">C++</text>
+      </g>
+      <path d="M24 177H434" stroke="#3B82F6" stroke-opacity=".14"/>
+    </g>
+    <g transform="translate(487 220)">
+      <rect width="459" height="190" rx="16" fill="#111827" stroke="#00F5D4" stroke-opacity=".35"/>
+      <path d="M16 1h427" stroke="url(#violetCyan)" stroke-width="3" stroke-linecap="round"/>
+      <g transform="translate(24 21)" fill="none" stroke="#00F5D4" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M2 28V16h7v12M13 28V8h7v20M24 28V2h7v26M1 31h32"/>
+      </g>
+      <text x="70" y="42" fill="#E5E7EB" font-size="16" font-weight="700" letter-spacing=".8">OPS &amp; ANALYTICS</text>
+      <text x="70" y="60" fill="#9CA3AF" font-size="10" letter-spacing="1.2">SHIP / INSPECT / LEARN</text>
+      <circle cx="425" cy="31" r="3" fill="#00F5D4">
+        <animate attributeName="opacity" values=".4;1;.4" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="437" cy="31" r="2" fill="#3B82F6" opacity=".8"/>
+      <g fill="#0D1117" stroke="#00F5D4" stroke-opacity=".32">
+        <rect x="95" y="82" width="126" height="34" rx="9"/>
+        <rect x="237" y="82" width="126" height="34" rx="9"/>
+        <rect x="95" y="130" width="126" height="34" rx="9"/>
+        <rect x="237" y="130" width="126" height="34" rx="9"/>
+      </g>
+      <g fill="#E5E7EB" font-size="12" font-weight="600" text-anchor="middle">
+        <text x="158" y="103">Git</text>
+        <text x="300" y="103">Docker</text>
+        <text x="158" y="151">Power BI</text>
+        <text x="300" y="151">VS Code</text>
+      </g>
+      <path d="M24 177H434" stroke="#00F5D4" stroke-opacity=".14"/>
+    </g>
+  </g>
+</svg>

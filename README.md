@@ -102,7 +102,7 @@
 <p align="center"><em>Languages, frameworks, databases, and cloud tools in my daily workflow.</em></p>
 
 <div align="center">
-  <img src="assets/tech-universe-grid.svg" width="100%" alt="Sixteen technology tiles in two rows: Java, Python, C++, JavaScript, TypeScript, React, Vite, Node.js, PostgreSQL, PostGIS, Supabase, Tailwind CSS, Git, Docker, Power BI, and VS Code." />
+  <img src="assets/tech-universe-bento.svg" width="100%" alt="Four domain pods for Core and UI (React, TypeScript, JavaScript, Vite, Tailwind CSS), Backend and Spatial (Node.js, PostgreSQL, PostGIS, Supabase), Languages (Python, Java, C++), and Ops and Analytics (Git, Docker, Power BI, VS Code)." />
 </div>
 
 <br/>
@@ -114,7 +114,7 @@
   <img src="https://img.shields.io/badge/%E2%9C%A6-SKILLS%20%26%20SUPERPOWERS-0D1117?style=for-the-badge&labelColor=3B82F6" alt="Skills and Superpowers" />
 </p>
 <div align="center">
-  <img src="assets/skills-superpowers-grid.svg" width="100%" alt="Nine cyber skill cards in three rows: Full-stack web, Backend and PostGIS, Data analytics, Problem solving, System design, SQL and databases, UI and prototyping, Hackathons, and Collaboration." />
+  <img src="assets/skills-superpowers-bento.svg" width="100%" alt="Two featured capabilities, Full-stack Web and Backend and PostGIS, above staggered chips for Data Analytics, System Design, Problem Solving, SQL and Databases, UI and Prototyping, Hackathons, and Collaboration." />
 </div>
 
 <br/>
